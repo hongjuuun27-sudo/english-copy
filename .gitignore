@@ -1,0 +1,12 @@
+cc-*
+server/data/*.json
+tests/e2e/__pycache__/
+tests/out/
+node_modules/
+.env
+.env.*
+*.log
+*.jsonl
+/design/
+/screenshots/
+/server/
